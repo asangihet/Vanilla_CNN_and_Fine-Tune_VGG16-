@@ -1,0 +1,13 @@
+.venv/
+# Ignore dataset images
+data/
+
+# Ignore trained model files
+models/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
